@@ -74,8 +74,7 @@ The green squares, tended daily — plus a snake that eats them.
   <img alt="a snake eating my contribution graph" src="https://raw.githubusercontent.com/takko9ei/takko9ei/output/github-snake.svg">
 </picture>
 
-<img alt="github stats" src="https://github-readme-stats.vercel.app/api?username=takko9ei&show_icons=true&bg_color=00000000&title_color=607d63&icon_color=607d63&text_color=333333&border_color=D4D7CA" height="165">
-<img alt="top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=takko9ei&layout=compact&bg_color=00000000&title_color=607d63&text_color=333333&border_color=D4D7CA" height="165">
+![terminal-style stats card, generated daily in this repo](github-metrics.svg)
 
 ---
 
