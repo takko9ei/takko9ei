@@ -27,7 +27,7 @@
 
 ### `$ ls ~/projects`
 
-- **[Vibirding](https://github.com/takko9ei/Vibirding)** — my birding log that tidies itself. Jot a memo in the field; an agent files it into outings and a life list.
+- **[Vibirding](https://github.com/takko9ei/Vibirding)** — my birding log that tidies itself. Jot a memo in the field; an agent files it into outings and a life list — and answers when you ask about your records.
 - **[lunarXiv](https://github.com/takko9ei/lunarXiv)** — a fictional arXiv of android research, updated every three days. A 『超かぐや姫！』 fan work, written with a straight face.
 - **[perch-newtab](https://github.com/takko9ei/perch-newtab)** — a Chrome new tab with nothing on it but my links. Text first, no feeds, no noise.
 - **[jp-es-assistant](https://github.com/takko9ei/jp-es-assistant)** — a sidekick for Japanese entry-sheet (ES) forms. It drafts answers from my own notes; I do the copy-pasting. It never touches the page.
